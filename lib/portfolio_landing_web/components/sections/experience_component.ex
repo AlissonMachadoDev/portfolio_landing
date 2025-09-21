@@ -5,7 +5,29 @@ defmodule PortfolioLandingWeb.Components.Sections.ExperienceComponent do
   def experience(assigns) do
     experiences = [
       %{
-        period: "2023 - Present",
+        period: "Oct/2025 - now",
+        company: "TheRealReal",
+        role: "Senior Elixir FullStack Developer",
+        tech_stack: ["Elixir", "Phoenix", "Absinthe", "MySQL"],
+        extra_tech_stack: ["Ruby", "React"],
+        description: [
+
+        ],
+        extra: "Currently here"
+      },
+      %{
+        period: "Feb/2025 - Sep/2025",
+        company: "Just Travel",
+        role: "Elixir Backend Developer",
+        tech_stack: ["Elixir", "Phoenix", "Absinthe", "MySQL"],
+        extra_tech_stack: ["Travels and Bookings"],
+        description: [
+          "Developing new features for a travel system",
+          "Integrations with a diverse type of provider APIs"
+        ]
+      },
+      %{
+        period: "2023 - 2025",
         company: "Credisis",
         role: "Elixir Backend Developer",
         tech_stack: ["Elixir", "Phoenix", "Absinthe", "MySQL"],
@@ -16,7 +38,7 @@ defmodule PortfolioLandingWeb.Components.Sections.ExperienceComponent do
           "Leading a team with tasks distribution and teaching about the systems",
           "Support on maintanances, and emmergencial tasks"
         ],
-        extra: "Currently here"
+        extra: "Hard experience with payments and high availability systems"
       },
       %{
         period: "2022",
@@ -41,6 +63,7 @@ defmodule PortfolioLandingWeb.Components.Sections.ExperienceComponent do
         ]
       }
     ]
+    |> Enum.reverse()
 
     assigns = assign(assigns, :experiences, experiences)
 
